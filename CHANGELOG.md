@@ -1,5 +1,8 @@
 # Journal des mises à jour
 
+## 2026120302 (03/12/2026)
+- Dates de mise à jour des sources actualisées.
+
 ## 2026112423 (24/11/2026)
 - Mise à jour validée par le vérificateur.
 
