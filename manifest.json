@@ -1,9 +1,9 @@
 {
-  "version": 2026120302,
-  "generated": "2026-12-03T02:07:55+00:00",
+  "version": 2026121119,
+  "generated": "2026-12-11T19:26:46+00:00",
   "file": "cands.json",
-  "sha256": "29f61d301b3b82146a189073a84da4a858686c094bdf18873c8307e7b0063903",
-  "sig": "AgjPOEJHpqTGbL//SHrVafsIkBHgZfcgzDrpixgqbCYvnDocm5pBQVU8zZWbyGrcnYKVxV06UDmG4PXmlurtCg==",
-  "bytes": 235054,
+  "sha256": "44771f80bdc5346f06cf6f0f0dc0463f23e76e09944e68d24e5a022d6c01da8e",
+  "sig": "Pi0o9mA89k333P9rhLRPrz9JUhI3aCZ3NaJCLclTxJY7IYd/ZQioqCmh42PYXCnmRkgRyxML71AE+lxNSqwOCw==",
+  "bytes": 239284,
   "candidats": 13
 }
