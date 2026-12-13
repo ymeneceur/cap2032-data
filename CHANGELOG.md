@@ -1,5 +1,8 @@
 # Journal des mises à jour
 
+## 2026121317 (13/12/2026)
+- 1 candidature(s) retirée(s).
+
 ## 2026121119 (11/12/2026)
 - Dates de mise à jour des sources actualisées.
 
